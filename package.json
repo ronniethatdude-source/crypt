@@ -1,0 +1,10 @@
+{
+  "name": "crypt-truelayer-backend",
+  "version": "1.0.0",
+  "description": "Secure TrueLayer Open Banking backend for the Crypt app",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
